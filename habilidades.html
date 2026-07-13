@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - NEO</title>
+    <link rel="icon" type="image/x-icon" href="img/omega.png">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="particles-canvas"></canvas>
+    <!-- NAVEGADOR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark hero-section">
+        <div class="container-fluid position-relative">
+
+            <div class="d-flex align-items-center position-lg-absolute start-lg-50 translate-middle-lg-x">
+                <img src="img/omega.png" class="logo m-2" alt="">
+                <h1 class="mt-3">TEHdevilX</h1>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="aboutme.html">Sobre mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="">Habilidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PRIMER CONTENIDO -->
+    <div class="contenedor">
+        <div class="container position-relative skills-wrap" style="margin-top: 100px; z-index: 2;">
+
+            <div class="text-center mb-5 skills-heading">
+
+                <h1 class="nombre">Habilidades</h1>
+            </div>
+
+            <!-- Desarrollo Frontend -->
+            <div class="skills-category">
+                <h3 class="category-title"><i class="fa-solid fa-code"></i> Desarrollo Frontend</h3>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                            <h2 class="skill-title">HTML 5</h2>
+                            <p class="skill-desc">Estructuro arquitecturas web semánticas avanzadas, optimizadas para SEO técnico, accesibilidad global (WCAG) y un rendimiento de carga eficiente.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                            <h2 class="skill-title">CSS 3</h2>
+                            <p class="skill-desc">Domino el diseño responsivo moderno mediante Flexbox, CSS Grid y metodologías como BEM, implementando animaciones fluidas y transiciones optimizadas.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-bootstrap"></i></div>
+                            <h2 class="skill-title">Bootstrap 5</h2>
+                            <p class="skill-desc">Acelero el desarrollo frontend creando sistemas de diseño adaptables y componentes personalizados mediante la sobreescritura avanzada de variables.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+                            <h2 class="skill-title">JavaScript</h2>
+                            <p class="skill-desc">Programo lógica compleja en el lado del cliente utilizando JavaScript moderno (ES6+), manipulación avanzada del DOM, consumo asíncrono de APIs y POO.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-angular"></i></div>
+                            <h2 class="skill-title">Angular</h2>
+                            <p class="skill-desc">Desarrollo aplicaciones web SPA robustas y escalables, gestionando ciclos de vida de componentes, inyección de dependencias y routing avanzado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Control de versiones y contenedores -->
+            <div class="skills-category">
+                <h3 class="category-title"><i class="fa-solid fa-layer-group"></i> Control de Versiones &amp; Contenedores</h3>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+                            <h2 class="skill-title">GIT</h2>
+                            <p class="skill-desc">Gestiono el control de versiones mediante flujos de trabajo avanzados (Gitflow), resolución estratégica de conflictos, rebasing y administración eficiente.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-docker"></i></div>
+                            <h2 class="skill-title">Docker</h2>
+                            <p class="skill-desc">Contenedorizo aplicaciones multiplataforma, optimizando imágenes de múltiples etapas (multi-stage builds) y coordinando entornos locales complejos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seguridad e infraestructura -->
+            <div class="skills-category">
+                <h3 class="category-title"><i class="fa-solid fa-shield-halved"></i> Seguridad &amp; Infraestructura</h3>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-redhat"></i></div>
+                            <h2 class="skill-title">Ciberseguridad</h2>
+                            <p class="skill-desc">Implemento auditorías de vulnerabilidades esenciales, mitigación de riesgos en aplicaciones web (OWASP Top 10) y configuraciones de red seguras.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-brands fa-stackpath"></i></div>
+                            <h2 class="skill-title">StackPath</h2>
+                            <p class="skill-desc">Configuro y optimizo servicios de CDN y Web Application Firewall (WAF) para acelerar la entrega de contenido y bloquear amenazas en el borde (edge).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Productividad y otros -->
+            <div class="skills-category">
+                <h3 class="category-title"><i class="fa-solid fa-briefcase"></i> Productividad &amp; Otros</h3>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-solid fa-file-word"></i></div>
+                            <h2 class="skill-title">Word Expert</h2>
+                            <p class="skill-desc">Redacto y automatizo documentación técnica masiva, manuales de usuario y reportes corporativos utilizando estilos avanzados y plantillas dinámicas.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-solid fa-file-excel"></i></div>
+                            <h2 class="skill-title">Excel Expert</h2>
+                            <p class="skill-desc">Analizo grandes volúmenes de datos mediante funciones lógicas complejas, tablas dinámicas avanzadas, modelado de datos y automatización de reportes.</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-solid fa-palette"></i></div>
+                            <h2 class="skill-title">Fotografía</h2>
+                            <p class="skill-desc">Domino la composición visual, el manejo técnico de cámaras en modo manual, esquemas de iluminación profesional y el procesamiento digital avanzado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+            <div class="section-divider"></div>
+
+        <div class="container mb-5 mx-auto quote-section reveal " style="margin-top: 100px; max-width: 500px;">
+            <p style="font-style: italic; text-align: center;">"El destino de los hombres está hecho de momentos
+                felices, toda la vida los tiene, pero no de épocas felices..."</p>
+            <p style="text-align: right; font-weight: 900; color: rgb(0, 108, 248); padding-right: 15px;">Friedrich
+                Nietzsche</p>
+        </div>
+
+        <style>
+            .skills-kicker {
+                display: inline-block;
+                font-size: 12px;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+                color: rgb(0, 108, 248);
+                font-weight: 600;
+                margin-bottom: 8px;
+            }
+
+            .skills-title {
+                color: #fff;
+                font-weight: 700;
+                margin: 0;
+            }
+
+            .skills-underline {
+                width: 60px;
+                height: 3px;
+                background: rgb(0, 108, 248);
+                border-radius: 3px;
+                margin-top: 14px;
+            }
+
+            .skills-category {
+                margin-bottom: 3.5rem;
+            }
+
+            .category-title {
+                color: #fff;
+                font-size: 1.1rem;
+                font-weight: 600;
+                margin-bottom: 1.5rem;
+                padding-bottom: 0.75rem;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .category-title i {
+                color: rgb(0, 108, 248);
+                font-size: 1rem;
+            }
+
+            .skill-card {
+                height: 100%;
+                background: rgba(33, 37, 41, 0.5);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                border-radius: 14px;
+                padding: 1.75rem 1.5rem;
+                text-align: center;
+                transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+            }
+
+            .skill-card:hover {
+                transform: translateY(-6px);
+                border-color: rgba(0, 108, 248, 0.5);
+                background: rgba(33, 37, 41, 0.75);
+                box-shadow: 0 12px 30px rgba(0, 108, 248, 0.15);
+            }
+
+            .skill-icon {
+                font-size: 2.75rem;
+                color: rgba(255, 255, 255, 0.85);
+                margin-bottom: 1rem;
+                transition: color 0.25s ease, transform 0.25s ease;
+            }
+
+            .skill-card:hover .skill-icon {
+                color: rgb(0, 108, 248);
+                transform: scale(1.08);
+            }
+
+            .skill-title {
+                color: #fff;
+                font-size: 1.15rem;
+                font-weight: 600;
+                margin-bottom: 0.75rem;
+            }
+
+            .skill-desc {
+                color: rgba(255, 255, 255, 0.65);
+                font-size: 0.9rem;
+                line-height: 1.5;
+                margin: 0;
+            }
+
+            .skill-card.in-view {
+                animation: skillFadeUp 0.6s ease forwards;
+            }
+
+            @keyframes skillFadeUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(24px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+        </style>
+
+        <script>
+            (function () {
+                var cards = document.querySelectorAll('.skill-card');
+                if (!('IntersectionObserver' in window)) {
+                    cards.forEach(function (c) { c.classList.add('in-view'); });
+                    return;
+                }
+                cards.forEach(function (card) { card.style.opacity = '0'; });
+                var observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry, i) {
+                        if (entry.isIntersecting) {
+                            setTimeout(function () {
+                                entry.target.classList.add('in-view');
+                            }, (i % 3) * 90);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.15 });
+                cards.forEach(function (card) { observer.observe(card); });
+            })();
+        </script>
+
+        <!-- FOOTER -->
+         <footer class="text-center mt-5" style="background-color: #212529;">
+            <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+                © 2026 Copyright:
+                <a href="#" style="color: white;">Powered by @neo - Isaias Samaniego</a>
+            </div>
+        </footer>
+
+        <script src="scripts.js"></script>
+        <script src="https://kit.fontawesome.com/643787285b.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+            integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>

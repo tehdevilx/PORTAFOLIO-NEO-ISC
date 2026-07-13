@@ -1,0 +1,525 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* para quitar la barra de scroll horizontal */
+html::-webkit-scrollbar, 
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* constantes */
+:root {
+    --blue: rgb(0, 108, 248);
+    --blue-glow: rgba(0, 108, 248, 0.4);
+    --blue-dim: rgba(0, 108, 248, 0.1);
+
+}
+
+/* dropbody */
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    background-color: #060810;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* navegacion general */
+.navbar {
+    backdrop-filter: blur(8px);
+    background-color: rgba(6, 8, 16, 0.85) !important;
+    border-bottom: 1px solid rgba(0, 108, 248, 0.15);
+    transition: all 0.3s ease;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar.scrolled {
+    box-shadow: 0 4px 30px rgba(0, 108, 248, 0.2);
+}
+
+.nav-link {
+    position: relative;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition: color 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--blue);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: var(--blue) !important;
+}
+
+/* milogoico */
+.logo {
+    height: 80px;
+    width: 80px;
+    padding: 15px;
+    filter: drop-shadow(0 0 8px var(--blue-glow));
+    animation: pulse-logo 3s ease-in-out infinite;
+}
+
+@keyframes pulse-logo {
+    0%, 100% { filter: drop-shadow(0 0 6px var(--blue-glow)); }
+    50% { filter: drop-shadow(0 0 18px rgba(0, 108, 248, 0.8)); }
+}
+
+/* nombre */
+.nombre {
+    color: var(--blue);
+    font-weight: 900;
+}
+
+
+/* fotocarnet */
+.profile-wrapper {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px; 
+}
+
+.profile {
+    border: 4px solid var(--blue);
+    border-radius: 50%;
+    width: clamp(160px, 30vw, 230px);
+    height: clamp(160px, 30vw, 230px);
+    object-fit: cover;
+    position: relative;
+    z-index: 2;
+
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0% {
+        box-shadow: 0 0 25px var(--blue-glow);
+    }
+    50% {
+        box-shadow: 0 0 50px var(--blue-glow), 0 0 20px var(--blue);
+    }
+    100% {
+        box-shadow: 0 0 25px var(--blue-glow);
+    }
+}
+
+/* habilidades */
+.ico {
+    width: 20px;
+    height: 20px;
+}
+
+.habilidades {
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.habilidades::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--blue);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+    z-index: 0;
+    opacity: 0.15;
+}
+
+.habilidades:hover::before {
+    transform: scaleX(1);
+}
+
+.habilidades:hover {
+    box-shadow: 0 10px 30px var(--blue-glow);
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.habilidades i, .habilidades a, .habilidades * {
+    position: relative;
+    z-index: 1;
+}
+
+/* mas informacion */
+.informacion {
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.informacion:hover {
+    box-shadow: 0 10px 30px var(--blue-glow);
+    transform: translateY(-4px);
+    border-color: var(--blue);
+    background-color: var(--blue-dim);
+}
+
+/* cards de bootstrap */
+.cardtrans {
+    border: 1px solid rgba(0, 108, 248, 0.3);
+    border-radius: 16px;
+    transition: all 0.35s ease;
+    display: flex;
+    align-items: center;
+    background: var(--dark-mid);
+    position: relative;
+    overflow: hidden;
+}
+
+.cardtrans::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--blue), transparent);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+}
+
+.cardtrans:hover::before {
+    transform: scaleX(1);
+}
+
+.cardtrans:hover {
+    box-shadow: 0 16px 40px rgba(0, 108, 248, 0.25);
+    transform: translateY(-8px);
+    border-color: var(--blue);
+}
+
+.card-body {
+    border-radius: 16px;
+}
+
+/* divisiones entre temas */
+.section-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--blue), transparent);
+    margin: 40px 0;
+    opacity: 0.4;
+}
+
+/* frase final */
+.quote-section {
+    position: relative;
+    padding: 60px 20px;
+}
+
+.quote-section::before {
+    content: '"';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 8rem;
+    color: var(--blue);
+    opacity: 0.08;
+    font-family: Georgia, serif;
+    line-height: 1;
+}
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* footer */
+footer {
+    background: linear-gradient(to top, #060810, #0f1117) !important;
+    border-top: 1px solid rgba(0, 108, 248, 0.15);
+}
+
+/* decoracion general de los links */
+a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#particles-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.contenedor {
+    position: relative;
+    z-index: 1;
+}
+
+.navbar {
+    z-index: 100 !important;
+}
+
+/* imagenes del album */
+
+  .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 1rem 0;
+  }
+
+  .photo-grid .photo-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    aspect-ratio: 3/3;
+    background: #0c1a2e;
+    cursor: pointer;
+  }
+
+  .photo-grid .photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s cubic-bezier(0.25,0.46,0.45,0.94), filter 0.45s ease;
+    filter: grayscale(30%) brightness(0.85);
+  }
+
+  .photo-grid .photo-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,30,70,0) 40%, rgba(0,10,35,0.75) 100%);
+    z-index: 1;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+  }
+
+  .photo-grid .photo-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    transition: border-color 0.35s ease;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .photo-grid .photo-card:hover img {
+    transform: scale(1.07);
+    filter: grayscale(0%) brightness(1);
+  }
+
+  .photo-grid .photo-card:hover::before { opacity: 0.3; }
+
+  .photo-grid .photo-card:hover::after { border-color: rgba(0, 108, 248, 0.8); }
+
+  .photo-grid .photo-label {
+    position: absolute;
+    bottom: 10px;
+    left: 12px;
+    z-index: 3;
+    font-size: 12px;
+    font-weight: 500;
+    color: #B5D4F4;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+
+  .photo-grid .photo-card:hover .photo-label { opacity: 1; transform: translateY(0); }
+
+  /* para el modal */
+
+  #photo-modal {
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+#photo-modal.visible {
+    opacity: 1;
+}
+
+#photo-modal img {
+    transform: scale(0.85);
+    transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+#photo-modal.visible img {
+    transform: scale(1);
+}
+
+  @media (max-width: 520px) {
+    .photo-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* formulario de contacto */
+
+.contact-label {
+    color: #b2b9c0;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+    margin-bottom: 6px;
+}
+
+.contact-input {
+    background-color: #14171d;
+    border: 1px solid rgba(0, 108, 248, 0.25);
+    border-radius: 8px;
+    color: white;
+    padding: 0.65rem 0.9rem;
+    font-family: "Raleway", sans-serif;
+    transition: all 0.3s ease;
+}
+
+.contact-input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.contact-input:focus {
+    background-color: #14171d;
+    color: white;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px var(--blue-dim), 0 0 20px var(--blue-glow);
+    outline: none;
+}
+
+textarea.contact-input {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-submit {
+    background-color: transparent;
+    border: 2px solid var(--blue);
+    color: white;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 0.65rem 2rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.contact-submit span,
+.contact-submit {
+    position: relative;
+}
+
+.contact-submit:hover {
+    box-shadow: 0 10px 30px var(--blue-glow);
+    transform: translateY(-3px);
+    border:2px solid var(--blue);
+    color: white;
+}
+
+.contact-submit:hover::before {
+    transform: scaleX(1);
+}
+
+.contact-submit:active {
+    transform: translateY(-1px);
+}
+
+#contact-status.success {
+    color: #4dd67a;
+}
+
+#contact-status.error {
+    color: #ff6b6b;
+}
+
+@media (max-width: 576px) {
+    .contact-submit {
+        width: 100%;
+    }
+}
+
+/* responsividad general */
+@media (max-width: 768px) {
+    .hero-section::after { width: 200px; height: 200px; }
+    .profile { height: 160px; width: 160px; }
+
+    .nombre,
+    h1.nombre {
+        font-size: clamp(1.6rem, 6vw, 2.5rem);
+    }
+
+    .navbar h1,
+    .navbar-brand-title {
+        font-size: 1.3rem;
+    }
+
+    .logo {
+        height: 55px;
+        width: 55px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
